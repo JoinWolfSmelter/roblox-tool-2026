@@ -1,0 +1,7 @@
+# td3k-44453c
+*.log
+__pycache__/
+*.gem
+tmp/
+*.pyc
+# 6cjj-3f37
