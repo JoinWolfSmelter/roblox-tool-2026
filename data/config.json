@@ -1,0 +1,15 @@
+{
+  "build": "td3k-44453c",
+  "stack": [
+    "python",
+    "php",
+    "ruby"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 907,
+  "rev": "45xm-aa1e"
+}
