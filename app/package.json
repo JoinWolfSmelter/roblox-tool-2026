@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "RobloxTool2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "wd5z-2928"
+}
