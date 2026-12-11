@@ -1,0 +1,3 @@
+# runtime pins for roblox-tool-2026 (td3k-44453c)
+click>=8,<9
+# fzm4-f1e6
